@@ -1,0 +1,9 @@
+# Directories with plots and scripts:
+set loadpath "/home/red/Desktop/Shenanigans/Plots/Experimental" "/home/red/Desktop/Shenanigans/Plots" "/home/red/Desktop/Shenanigans/Plots/Stable"
+
+# Canvas size, render in kitty, move last graph up before rendering next.
+set terminal kittygd transparent size 1450,800 truecolor scroll
+#set terminal kittygd transparent size 2700,2000 truecolor scroll
+
+# Workaround for transparent background with pywal themes:
+unset object 1
